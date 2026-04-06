@@ -1,0 +1,12 @@
+# Ignore ML models
+backend/chatbot/nlp/*.pt
+backend/chatbot/nlp/*.pth
+
+# Python
+__pycache__/
+*.pyc
+.env
+
+# Node
+node_modules/
+build/
